@@ -30,6 +30,7 @@ curl localhost:8989/actuator/refresh -d {} -H "Content-Type: application/json".
 Behind the scenes:
 
 when we call http://localhost:9090/config-client/message
+
 Response :a message from git repository on friday 953 IST
 
 1. REST api will git Zull proxy
